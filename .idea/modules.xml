@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/DIFERENCA/DIFERENCA.iml" filepath="$PROJECT_DIR$/DIFERENCA/DIFERENCA.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Funcionario/Funcionario.iml" filepath="$PROJECT_DIR$/Funcionario/Funcionario.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Geometria/Geometria.iml" filepath="$PROJECT_DIR$/Geometria/Geometria.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/PROJETOS JAVA MATEMATICA.iml" filepath="$PROJECT_DIR$/.idea/PROJETOS JAVA MATEMATICA.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Pecas/Pecas.iml" filepath="$PROJECT_DIR$/Pecas/Pecas.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Raio/Raio.iml" filepath="$PROJECT_DIR$/Raio/Raio.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Soma/Soma.iml" filepath="$PROJECT_DIR$/Soma/Soma.iml" />
+    </modules>
+  </component>
+</project>
